@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "220658_AaryaMaitra_DDOOCP", "FitnessTrackerProgram_AaryaMaitra_BS_IT\220658_AaryaMaitra_DDOOCP.csproj", "{1398E893-B642-4242-8D7A-9B8F86B01FF9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1398E893-B642-4242-8D7A-9B8F86B01FF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1398E893-B642-4242-8D7A-9B8F86B01FF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1398E893-B642-4242-8D7A-9B8F86B01FF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1398E893-B642-4242-8D7A-9B8F86B01FF9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DE891B5-E159-4651-A9E1-B810F637C84B}
+	EndGlobalSection
+EndGlobal
